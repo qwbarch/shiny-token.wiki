@@ -1,3 +1,7 @@
+Arguments with [] brackets is a value you'd replace with.
+Example: _/st convert 4_ - Converts the pokemon of the player's 4th party slot
+Arguments with | means or, so pick one or the other value.
+Example: _/st login hide_ - Hides login notifications
 | Command     | Arguments             | Description                     | Permission                 |
 |-------------|-----------------------|---------------------------------|----------------------------|
 | /st         |                       | Base command                    | shinytoken.command.base    |
