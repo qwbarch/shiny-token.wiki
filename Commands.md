@@ -1,7 +1,9 @@
-| Command     | Arguments                                       | Description                       | Permission               |
-|-------------|-------------------------------------------------|-----------------------------------|--------------------------|
-| /pd         | N/A                                             | Base command                      | pixeldex.command.base    |
-| /pd check   | N/A                                             | Check pokedex completion          | pixeldex.command.check   |
-| /pd claim   | N/A                                             | Claim available rewards           | pixeldex.command.claim   |
-| /pd rewards | None or 10\|20\|30\|40\|50\|60\|70\|80\|90\|100 | Show rewards for next reward tier | pixeldex.command.rewards |
-| /pd login   | show\|hide                                      | Show/hide login notifications     | pixeldex.command.login   |
+| Command     | Arguments             | Description                     | Permission                 |
+|-------------|-----------------------|---------------------------------|----------------------------|
+| /st         | N/A                   | Base command                    | shinytoken.command.base    |
+| /st check   | N/A                   | Check shiny token count         | shinytoken.command.check   |
+| /st convert | <partySlot>           | Convert pokemon to shiny        | shinytoken.command.convert |
+| /st login   | show\|hide            | Show/hide login notifications   | shinytoken.command.login   |
+| /st add     | <playerName> <amount> | Add token amount to player      | shinytoken.admin.add       |
+| /st remove  | <playerName> <amount> | Remove token amount from player | shinytoken.admin.remove    |
+| /st reset   | <playerName>          | Reset token amount of player    | shinytoken.admin.reset     |
