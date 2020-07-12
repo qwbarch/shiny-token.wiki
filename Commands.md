@@ -1,7 +1,7 @@
 | Command     | Arguments             | Description                     | Permission                 |
 |-------------|-----------------------|---------------------------------|----------------------------|
-| /st         | N/A                   | Base command                    | shinytoken.command.base    |
-| /st check   | N/A                   | Check shiny token count         | shinytoken.command.check   |
+| /st         |                       | Base command                    | shinytoken.command.base    |
+| /st check   |                       | Check shiny token count         | shinytoken.command.check   |
 | /st convert | <partySlot>           | Convert pokemon to shiny        | shinytoken.command.convert |
 | /st login   | show\|hide            | Show/hide login notifications   | shinytoken.command.login   |
 | /st add     | <playerName> <amount> | Add token amount to player      | shinytoken.admin.add       |
